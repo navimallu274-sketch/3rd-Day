@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile Card</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: rgb(94, 0, 0);
+            font-family: Arial;
+        }
+        .profile-card {
+            width: 350px;
+            min-height: 420px;
+            background: linear-gradient color(srgb red green blue);
+            border-radius: 40px;
+            padding: 75px 20px 25px;
+        }
+        .profile {
+            background: #4ca8a8;
+            border: 3px solid white;
+            border-radius: 35px;
+            min-height: 320px;
+            padding: 110px 20px 25px;
+            text-align: center;
+            position: relative;
+        }
+        .avatar {
+            width: 120px;
+            height: 120px;
+            background: skyblue;
+            border: 5px solid rgb(209, 8, 8);
+            border-radius: 50%;
+            position: absolute;
+            top: -85px;
+            left: 50%;
+            transform: translateX(-50%);
+            overflow: hidden;
+            margin-top: 40px;
+        }
+        .head {
+            width: 45px;
+            height: 58px;
+            background: rgb(207, 102, 102);
+            border-radius: 50%;
+            position: absolute;
+            top: 25px;
+            left: 33px;
+            border: 4px solid ;
+        }
+        .head::before {
+            content: "";
+            position: absolute;
+            width: 48px;
+            height: 25px;
+            background: brown;
+            border-radius: 50% 50% 20% 20%;
+            top: -12px;
+            left: -5px;
+        }
+        .body {
+            width: 100px;
+            height: 65px;
+            background: pink;
+            border-radius: 50% 50% 0 0;
+            position: absolute;
+            bottom: -15px;
+            left: 5px;
+            border: 3px solid white;
+        }
+        h1 {
+            color: burlywood;
+            font-size: 27px;
+            margin-bottom: 8px;
+        }
+        h2 {
+            color: skyblue;
+            font-size: 20px;
+            margin-bottom: 25px;
+        }
+        p {
+            color: green;
+            font-size: 17px;
+            font-weight: bold;
+            line-height: 1.5;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="profile-card">
+        <div class="profile">
+           <div class="avatar">
+                <div class="head"></div>
+                <div class="body"></div>
+            </div>
+            <h1>Mallu Navi</h1>
+            <h2>Title Preseder</h2>
+            <p>
+                kle college 
+            </p>
+            <p>Reg no = 108</p>
+            <p>mob no.9108422156</p>
+            <p>ad:singapur</p>
+            <p>s/o:zxy</p>
+        </div>
+    </div>
+</body>
+</html>
